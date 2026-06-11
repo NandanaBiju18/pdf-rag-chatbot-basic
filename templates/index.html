@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PDF RAG Chatbot</title>
+</head>
+<body>
+
+    <h1>PDF RAG Chatbot</h1>
+
+    <h2>Upload PDF</h2>
+
+    <form action="/upload" method="post" enctype="multipart/form-data">
+        <input type="file" name="pdf">
+        <button type="submit">Upload</button>
+    </form>
+
+    <hr>
+
+    <h2>Ask Question</h2>
+
+    <form action="/ask" method="post">
+        <input
+            type="text"
+            name="question"
+            placeholder="Enter question"
+            size="60"
+        >
+        <button type="submit">Ask</button>
+    </form>
+
+</body>
+</html>
